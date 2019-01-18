@@ -1,7 +1,9 @@
 ## Sprint 1
 * [Meeting Minutes](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Meeting-Minutes)
 * [User Stories](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/User-Stories)
+* [User Storyboard]
 * [Use Cases](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Use-Cases)
+* [UML](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/UML)
 
 ## Sprint 2
 

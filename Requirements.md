@@ -1,12 +1,12 @@
 # **Requirements**
 
-### Must haves
+### Must have
 * 
 
-### Should haves
+### Should have
 * 
 
-### Could haves
+### Could have
 * 
 
 ### Unlikely

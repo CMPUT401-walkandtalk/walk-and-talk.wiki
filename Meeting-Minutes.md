@@ -1,4 +1,4 @@
-## **January 18, 2019**
+# **January 18, 2019**
 
 _Reminder: UI Storyboard due in 10 days - January 28._
 

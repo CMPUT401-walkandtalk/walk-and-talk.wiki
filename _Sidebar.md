@@ -5,6 +5,7 @@
 * [Use Cases](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Use-Cases)
 * [UML](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/UML)
 * [Requirements](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Requirements)
+* [Glossary](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Glossary)
 
 ## Sprint 2
 

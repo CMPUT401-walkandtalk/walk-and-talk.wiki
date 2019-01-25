@@ -4,6 +4,7 @@
 * [User Storyboard](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/User-Storyboard)
 * [UML](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/UML)
 * [Requirements](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Requirements)
+* [Release Planning](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT401-walkandtalk/walk-and-talk/wiki/Glossary)
 
 ## Sprint 2

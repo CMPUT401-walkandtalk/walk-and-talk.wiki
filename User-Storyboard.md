@@ -74,7 +74,7 @@
 ## Sign up for an Event
 1. The user will press the 'magnifying glass' icon on the navigation bar
 2. The user will the option to search for keywords to filter events
-     1. If no keyword is inputted, page will be ordered by events closest to the user
+     1. If no keyword is inputted, the app will be ordered by events closest to the user
 4. Each card view of an event will display:
     1. Event name 
     2. Date

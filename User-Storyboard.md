@@ -57,7 +57,7 @@
 1. The user will press the "profile" icon on the navigation bar
 2. The user will then press the "Past Events" button
 3. The user will be presented with a list view of all previous events
-4. The user can view an event in detail by linking any of the card views
+4. The user can view an event in detail by tapping any of the events
 5. Upon tapping on an event, the user will be displayed all information about that event
 
 ![](LINK GOES HERE)
